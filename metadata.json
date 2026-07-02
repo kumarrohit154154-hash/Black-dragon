@@ -1,0 +1,6 @@
+{
+  "name": "WinGo Signals and Admin Predictor",
+  "description": "WinGo 1M live signals prediction with real-time period history tracking, secure device ID generation, an admin panel to verify bet credits, and interactive payment tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
